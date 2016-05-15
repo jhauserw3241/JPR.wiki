@@ -13,7 +13,10 @@ The goal of the Jigsaw Puzzle Resolver is a robot that will put together a recta
 5. The project must be able to put together the puzzle.
 
 ## Design
+### Software
+The most challenging part of this project is going to be the image recognition for the puzzle pieces.
 
+### Hardware
 
 ## Implementation
 
