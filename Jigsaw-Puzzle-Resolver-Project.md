@@ -40,15 +40,17 @@ The most challenging part of this project is going to be the image recognition f
 | GetPictureColorTest | Test whether the colors of the puzzle piece can be determined |      |
 
 ### Hardware
-Name             Description                     Done
-TakePicutreTest  Take a picture with the camera
+| Name            | Description                    | Done |
+| --------------- | ------------------------------ | ---- |
+| TakePicutreTest | Take a picture with the camera |      |
 
 ## Schedule
-Task                                                   Projected Completion Date    Actual Completion Date
-Design                                                 05/27/16
-Detect edges of puzzle piece                           06/10/16
-Detect colors on puzzle piece                          06/24/16
-Sort puzzle pieces                                     07/01/16
-Add hardware to take pictures of puzzle pieces         07/08/16
-Add hardware to get the pieces out of the puzzle box   07/15/16
-Add hardware to put together the pieces of the puzzle  07/22/16
+| Task                                                  | Projected Completion Date  | Actual Completion Date |
+| ----------------------------------------------------- | -------------------------- | ---------------------- |
+| Design                                                | 05/27/16                   |                        |
+| Detect edges of puzzle piece                          | 06/10/16                   |                        |
+| Detect colors on puzzle piece                         | 06/24/16                   |                        |
+| Sort puzzle pieces                                    | 07/01/16                   |                        |
+| Add hardware to take pictures of puzzle pieces        | 07/08/16                   |                        |
+| Add hardware to get the pieces out of the puzzle box  | 07/15/16                   |                        |
+| Add hardware to put together the pieces of the puzzle | 07/22/16                   |                        |
