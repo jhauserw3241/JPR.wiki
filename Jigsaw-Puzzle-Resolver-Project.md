@@ -32,12 +32,12 @@ The most challenging part of this project is going to be the image recognition f
 
 ## Tests
 ### Software
-Name                Description                                                    Done
-AddPictureTest      Test whether the addition of a picture was handled correctly
-RemovePictureTest   Test whether the removal of a picture was handled correctly
-GetPictureShapeTest Test whether the shape of the puzzle piece can be determined
-GetPictureColorTest Test whether the colors of the puzzle piece can be determined
-
+| Name                | Description                                                   | Done |
+| ------------------- | ------------------------------------------------------------- | ---- |
+| AddPictureTest      | Test whether the addition of a picture was handled correctly  |      |
+| RemovePictureTest   | Test whether the removal of a picture was handled correctly   |      |
+| GetPictureShapeTest | Test whether the shape of the puzzle piece can be determined  |      |
+| GetPictureColorTest | Test whether the colors of the puzzle piece can be determined |      |
 
 ### Hardware
 Name             Description                     Done
