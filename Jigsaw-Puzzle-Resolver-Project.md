@@ -21,8 +21,10 @@ The goal of the Jigsaw Puzzle Resolver is a robot that will put together a recta
 
 ## Design
 ### Software
+The diagram is in the "Design" directory in the repository.
 
 ### Hardware
+
 
 ## Implementation
 ### Software
